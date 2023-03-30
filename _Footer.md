@@ -294,7 +294,7 @@ Por simulación:
  Fig. 9 Simulación voltaje de Thévenin 
 
 
-![image](https://user-images.githubusercontent.com/129318833/228867798-f57e3518-7836-4652-afcf-1d74f44a8b81.png)
+![image](https://user-images.githubusercontent.com/129318833/228886995-cc426cba-2ea8-489b-bc4b-a843622c52de.png)
 
 
 Fig. 10 Simulación resistencia de Thévenin 
