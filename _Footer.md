@@ -337,20 +337,20 @@ Circuito #3 montado experimentalmente
 
 CONLUSIONES Y RETOS 
 
-![image](https://user-images.githubusercontent.com/129318833/228877601-5b167216-dd71-4fd1-af3b-f2a816edd66b.png)
+![image](https://user-images.githubusercontent.com/129318833/228884137-c66f3733-42f0-4cf6-957e-089806bdc1e1.png)
 
 
 Tabla 1 voltajes en las resistencias correspondientes al circuito 1
 
 
-![image](https://user-images.githubusercontent.com/129318833/228877776-30108eff-4924-421c-918c-1cd8ddc99850.png)
+![image](https://user-images.githubusercontent.com/129318833/228884311-581f98c2-04c6-4871-bb60-47fb017f075e.png)
 
 
 Tabla 2 corrientes correspondientes al circuito 1 
 
 Circuito 2
 
-![image](https://user-images.githubusercontent.com/129318833/228878224-aef2f34e-b4ae-45e6-ac22-7cb5dc1512db.png)
+![image](https://user-images.githubusercontent.com/129318833/228884538-97ec14b7-87ac-44da-8152-2b6ae949044d.png)
 
 
 Tablas correspondientes al Vth Y Rth del circuito 2
